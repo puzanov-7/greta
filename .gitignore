@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+
+# ML-модели (298 MB — не в Git)
+greta_models/
+*.bin
+*.ot
+*.h5
+*.onnx
+
+# Данные (в корне и в /greta/, но НЕ greta/data/ — там код!)
+/data/
+greta/data/*.pkl
+greta/data/*.db
+*.db
+*.sqlite
+*.pages
+snapshot.bin
+wal.log
+
+# Секреты
+.env
+.env.*
+!.env.example
+*.key
+license.json
+credentials*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Логи
+*.log
+logs/
+
+# Прочее
+node_modules/
+*.bak
+tmp/

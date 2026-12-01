@@ -1,0 +1,12 @@
+# GRETA — базовые зависимости
+dash>=2.18,<3
+dash-bootstrap-components>=1.6,<2
+plotly>=5.24,<6
+pandas>=2.2,<3
+numpy>=1.26,<3
+python-dotenv>=1.0
+requests>=2.31
+ccxt>=4.4
+feedparser>=6.0
+beautifulsoup4>=4.12
+lxml>=5.0

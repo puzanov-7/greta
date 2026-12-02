@@ -38,7 +38,7 @@
 |---|---|
 | **Версия** | 1.0.5 — сразу дашборд (Android 5.0+) |
 | **Размер** | 20.7 МБ |
-| **Документация** | [Установка](docs/mobile/INSTALL-ANDROID.md) · [Архитектура](docs/mobile/ARCHITECTURE.md) · [Изменения](docs/mobile/CHANGELOG.md) |
+| **Документация** | [Установка](docs/mobile/INSTALL-ANDROID.md) · [Архитектура](docs/mobile/ARCHITECTURE.md) · [Автообновление](docs/mobile/AUTOUPDATE.md) · [Изменения](docs/mobile/CHANGELOG.md) |
 | **Безопасность** | Сертификатный пиннинг (сертификат до 2036 г.) |
 | **Обновления** | Автоматически при запуске |
 

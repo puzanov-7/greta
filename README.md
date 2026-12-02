@@ -26,7 +26,7 @@
 
 ## 📱 Мобильное приложение (Android)
 
-[![Скачать APK](https://img.shields.io/badge/Скачать-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/puzanov-7/greta/releases/download/v1.0.2-mobile/GRETA-1.0.2.apk)
+[![Скачать APK](https://img.shields.io/badge/Скачать-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/puzanov-7/greta/releases/download/v1.0.4-mobile/GRETA-1.0.4.apk)
 
 <p align="center">
   <img src="docs/mobile/qr-download.png" width="260" alt="QR-код для скачивания GRETA Mobile">
@@ -36,7 +36,7 @@
 
 | | |
 |---|---|
-| **Версия** | 1.0.2 (Android 5.0+) |
+| **Версия** | 1.0.4 (Android 5.0+) |
 | **Размер** | 20.7 МБ |
 | **Документация** | [Установка](docs/mobile/INSTALL-ANDROID.md) · [Архитектура](docs/mobile/ARCHITECTURE.md) · [Изменения](docs/mobile/CHANGELOG.md) |
 | **Безопасность** | Сертификатный пиннинг (сертификат до 2036 г.) |

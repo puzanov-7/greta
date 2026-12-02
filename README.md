@@ -24,6 +24,29 @@
 
 ---
 
+## 📱 Мобильное приложение (Android)
+
+> Вынесено в отдельный репозиторий: **[puzanov-7/greta-mobile](https://github.com/puzanov-7/greta-mobile)**
+
+[![Скачать APK](https://img.shields.io/badge/Скачать-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/puzanov-7/greta-mobile/releases/latest/download/GRETA.apk)
+
+<p align="center">
+  <a href="https://github.com/puzanov-7/greta-mobile">
+    <img src="https://raw.githubusercontent.com/puzanov-7/greta-mobile/main/docs/qr-download.png" width="260" alt="QR-код ГРЭТА Mobile">
+  </a>
+</p>
+
+**Наведите камеру телефона** — откроется страница скачивания.
+
+| | |
+|---|---|
+| **Репозиторий** | [greta-mobile](https://github.com/puzanov-7/greta-mobile) |
+| **Версия** | 1.0.9 (Android 5.0+) |
+| **Платформа** | Flutter / Dart |
+| **Документация** | [Установка](https://github.com/puzanov-7/greta-mobile/blob/main/docs/INSTALL-ANDROID.md) · [Архитектура](https://github.com/puzanov-7/greta-mobile/blob/main/docs/ARCHITECTURE.md) |
+
+---
+
 ## Что такое GRETA
 
 **GRETA** — аналитическая платформа для финансовых рынков, которая

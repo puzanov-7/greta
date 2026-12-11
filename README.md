@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="GRETA" width="120" />
-
 # GRETA
 
 ### Новое слово в финансовой аналитике
